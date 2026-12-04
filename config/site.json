@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-12-04T13:00:00Z",
+  "home": {
+    "headline": "Crypto Savings Calculator",
+    "description": "Estimate and compare crypto earn rates for USDT, USDC, BTC, ETH and SOL from exchanges, wallets and DeFi protocols.",
+    "featuredCoinIds": [
+      "usdt",
+      "usdc",
+      "btc",
+      "eth",
+      "sol"
+    ],
+    "featuredProductIds": [
+      "mexc-usdt-earn-plus-flexible",
+      "coinw-usdt-flexible-savings",
+      "coinw-usdt-fixed-savings-180d",
+      "bybit-usdc-on-chain-earn",
+      "binance-usdc-simple-earn-flexible",
+      "aave-usdc-supply",
+      "mexc-btc-flexible-savings",
+      "mexc-eth-flexible-savings",
+      "gate-eth-fixed-earn-7d",
+      "walt-sol-earn",
+      "kucoin-sol-simple-earn-90d"
+    ]
+  },
+  "disclaimer": "Rates shown on this site are indicative snapshots collected from YieldBasics on December 2, 2026 and may change at any time. Boosted rates usually apply only up to a capped amount, so check the conditions on the official website before depositing. This website does not provide financial, legal or tax advice, does not custody assets, accept deposits or execute trades. Some links are affiliate links and we may earn a commission at no extra cost to you; commissions never affect data accuracy or ranking. Always verify rates, regional eligibility, minimum amounts and redemption rules on the platform's official website."
+}

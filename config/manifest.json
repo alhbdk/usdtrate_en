@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0",
+  "dataVersion": "2026-12-04.1",
+  "updatedAt": "2026-12-04T13:00:00Z",
+  "files": {
+    "coins": "coins.json",
+    "platforms": "platforms.json",
+    "products": "products.json",
+    "site": "site.json"
+  }
+}

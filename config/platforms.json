@@ -1,0 +1,131 @@
+{
+  "updatedAt": "2026-12-04T13:00:00Z",
+  "platforms": [
+    {
+      "id": "mexc",
+      "name": "MEXC",
+      "slug": "mexc",
+      "websiteUrl": "https://www.mexc.com",
+      "affiliateUrl": "https://s.mexc.com/referral/9iFGd9XcZr",
+      "platformType": "centralized",
+      "enabled": true,
+      "regions": [
+        "Global (restrictions apply)"
+      ],
+      "summary": "MEXC is a crypto exchange founded in 2018 and registered in Seychelles. Its Earn section offers flexible and fixed savings products, including short first-deposit promotions.",
+      "riskNotice": "MEXC has no MiCA licence and has received warnings from the Dutch AFM and Japan's FSA. It does not accept users from the US, UK, Canada and several other countries. Check product terms, eligibility and withdrawal conditions on the official website before depositing."
+    },
+    {
+      "id": "coinw",
+      "name": "CoinW",
+      "slug": "coinw",
+      "websiteUrl": "https://www.coinw.com",
+      "affiliateUrl": "https://www.coinw.com/en_US/register?r=26756348",
+      "platformType": "centralized",
+      "enabled": true,
+      "regions": [
+        "Global"
+      ],
+      "summary": "CoinW is a crypto exchange founded in 2017 and based in the UAE. Its earn products are mainly fixed-term savings, with boosted rates available on limited amounts.",
+      "riskNotice": "CoinW publishes self-reported reserve figures and no independent audit was found. Some advertised rates are largely paid in the platform's own CWC token. Check product terms, eligibility and redemption rules on the official website."
+    },
+    {
+      "id": "walt",
+      "name": "Walt",
+      "slug": "walt",
+      "websiteUrl": "https://walt.io",
+      "affiliateUrl": "https://telegram.me/walt/start?startapp=ref-3-Eaf_7ElBp0A",
+      "platformType": "wallet",
+      "enabled": true,
+      "regions": [
+        "Global (not available in the US or UK)"
+      ],
+      "summary": "Walt is a crypto app inside Telegram, formerly called Wallet in Telegram, operated by TG Wallet Inc. in Panama. It offers flexible earn products shown inside the app.",
+      "riskNotice": "The standard Walt account is custodial and the operator states that it operates from a jurisdiction without authorisation or statutory consumer protection. Walt is not available in the US or UK. Rates are checked manually and can change at any time."
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "slug": "gate",
+      "websiteUrl": "https://www.gate.com",
+      "affiliateUrl": "https://www.gate.com/rewards_hub?ch=RewardsHub&ref=VLMVUVSKCA&ref_type=145",
+      "platformType": "centralized",
+      "enabled": true,
+      "regions": [
+        "Global (restrictions apply)"
+      ],
+      "summary": "Gate started in 2013 as Bter.com, became Gate.io in 2017 and rebranded to Gate.com in 2025. It lists a very wide range of coins and offers Simple Earn and fixed-term products.",
+      "riskNotice": "Gate shows earn rates only to signed-in users, so rates are checked manually. It publishes proof-of-reserves reports; check regional eligibility, product terms and withdrawal conditions on the official website."
+    },
+    {
+      "id": "bybit",
+      "name": "Bybit",
+      "slug": "bybit",
+      "websiteUrl": "https://www.bybit.com",
+      "affiliateUrl": "https://www.bybit.com/invite?ref=7JY8Q8",
+      "platformType": "centralized",
+      "enabled": true,
+      "regions": [
+        "Global (restrictions apply)"
+      ],
+      "summary": "Bybit is a crypto exchange founded in 2018 and based in Dubai. It offers Flexible Savings, On-Chain Earn and fixed-rate loan products, and its European arm is authorised under MiCA in Austria.",
+      "riskNotice": "In February 2025 hackers linked to North Korea stole about USD 1.5 billion in ETH from a Bybit wallet. Rates are visible only to signed-in users. Check regional eligibility and product terms before depositing."
+    },
+    {
+      "id": "binance",
+      "name": "Binance",
+      "slug": "binance",
+      "websiteUrl": "https://www.binance.com",
+      "affiliateUrl": "https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_3JK5B",
+      "platformType": "centralized",
+      "enabled": true,
+      "regions": [
+        "Global (restrictions apply)"
+      ],
+      "summary": "Binance is a crypto exchange founded in 2017. Its Simple Earn products pay a variable rate on flexible balances and a set rate on locked terms.",
+      "riskNotice": "Binance pleaded guilty in 2023 to US anti-money-laundering violations and has no official headquarters; it operates through regional entities. Availability and licences vary by jurisdiction, so check local rules and product terms before depositing."
+    },
+    {
+      "id": "kucoin",
+      "name": "KuCoin",
+      "slug": "kucoin",
+      "websiteUrl": "https://www.kucoin.com",
+      "affiliateUrl": "https://link.kucoin.com/iqEP/alk9lpk6?rcode=5XVM8KJK",
+      "platformType": "centralized",
+      "enabled": true,
+      "regions": [
+        "Global (not available in the US)"
+      ],
+      "summary": "KuCoin is a crypto exchange founded in 2017 and based in Seychelles. It offers Simple Earn, staking and KCUSD products across many coins.",
+      "riskNotice": "KuCoin pleaded guilty in the US in 2025 to running an unlicensed money-transmitting business and has no US operations. Check regional eligibility, product terms and redemption rules before depositing."
+    },
+    {
+      "id": "okx",
+      "name": "OKX",
+      "slug": "okx",
+      "websiteUrl": "https://www.okx.com",
+      "affiliateUrl": "https://okx.com/join/2PGXPZ2P",
+      "platformType": "centralized",
+      "enabled": true,
+      "regions": [
+        "Global (restrictions apply)"
+      ],
+      "summary": "OKX traces its origins to OKCoin, founded in 2013, and has operated under the OKX name since 2017. Simple Earn pays a variable rate on flexible balances.",
+      "riskNotice": "OKX shows earn rates only to signed-in users, so rates are checked manually. Check regional availability, product terms and withdrawal conditions on the official website before depositing."
+    },
+    {
+      "id": "aave",
+      "name": "Aave",
+      "slug": "aave",
+      "websiteUrl": "https://aave.com",
+      "affiliateUrl": "https://aave.com/r/18497A",
+      "platformType": "decentralized",
+      "enabled": true,
+      "regions": [
+        "Global"
+      ],
+      "summary": "Aave is a decentralised lending protocol where you supply coins from your own wallet into on-chain pools and borrowers pay interest. Rates move with pool demand.",
+      "riskNotice": "Aave is non-custodial: you keep control of your own wallet. Main risks include smart-contract bugs, bad debt and collateral liquidation. Rates and pool availability can change at any time."
+    }
+  ]
+}

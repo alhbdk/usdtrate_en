@@ -1,0 +1,5 @@
+export type Coin = { id: string; symbol: string; name: string; type: string; decimals: number; enabled: boolean; sortOrder: number };
+export type Platform = { id: string; name: string; slug: string; logo?: string; websiteUrl: string; affiliateUrl?: string; platformType: string; regions: string[]; summary: string; riskNotice: string; enabled?: boolean };
+export type Product = { id: string; platformId: string; coinId: string; name: string; productType: string; rateType: "APR" | "APY"; rate: number; termType: "flexible" | "fixed"; termDays: number | null; minAmount: number; maxAmount: number | null; redemption: string; rewardCoinId: string | null; affiliateUrl: string | null; sourceUrl: string; lastVerifiedAt: string; status: "active" | "paused" | "expired"; featured: boolean };
+export type SiteConfig = { updatedAt: string; home: { headline: string; description: string; featuredCoinIds: string[]; featuredProductIds: string[] }; disclaimer: string };
+export type AppData = { coins: Coin[]; platforms: Platform[]; products: Product[]; site: SiteConfig; updatedAt: string };

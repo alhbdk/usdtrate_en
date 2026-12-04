@@ -1,0 +1,50 @@
+{
+  "updatedAt": "2026-12-04T13:00:00Z",
+  "coins": [
+    {
+      "id": "usdt",
+      "symbol": "USDT",
+      "name": "Tether",
+      "type": "stablecoin",
+      "decimals": 6,
+      "enabled": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "usdc",
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "type": "stablecoin",
+      "decimals": 6,
+      "enabled": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "btc",
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "decimals": 8,
+      "enabled": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "eth",
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "type": "crypto",
+      "decimals": 18,
+      "enabled": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "sol",
+      "symbol": "SOL",
+      "name": "Solana",
+      "type": "crypto",
+      "decimals": 9,
+      "enabled": true,
+      "sortOrder": 5
+    }
+  ]
+}
